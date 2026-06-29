@@ -15,7 +15,7 @@ My expertise goes far beyond standard data science. I am a hybrid professional w
 * **Data Science & ML:** Python (Advanced), PyTorch, Keras, Scikit-Learn, Pandas, NumPy, HDF5
 * **Software Engineering & DevOps:** Flask, Docker, Linux, Git/Fossil, HTML5/CSS3/JS, SQL
 * **Scientific Domain:** NMR (¹H, ¹⁹F, 2D), FTICR-MS, Analytical Chemistry, FAIR Principles, Data Management Plans
-* **Automation & Grants:** Workflow Automation (Gumloop), Grant Writing (H2020, ANR, ADEME), Agile Project Management
+* **Automation & Grants:** Workflow Automation (n8n, Gumloop), Grant Writing (H2020, ANR, ADEME), Agile Project Management
 
 ---
 
