@@ -24,18 +24,24 @@ Workflow automation • n8n • Monitoring • Technical documentation • Requi
 ## Recent projects
 ### Molecular Screening ML API
 **Python • FastAPI • scikit-learn • pytest • Docker**
+
 A reproducible ML API for molecular classification from SMILES, including training, validation, testing and documentation.
+
 ### PFAS Literature RAG
 **Python • FastAPI • Ollama • Embeddings • Hybrid Search**
+
 A local RAG system for scientific literature with source-grounded answers, citations, hybrid retrieval and comparison of retrieval strategies.
+
 ### Meeting Notes Assistant
 **Python • Whisper • LLMs**
+
 A local application for meeting recording, speech-to-text transcription and structured note generation.
 
 ---
 
 ## Selected Experience & Technical Highlights
 *🔒 Note: Most of my recent industrial R&D work is confidential. The examples below illustrate some of the technical problems I have worked on across software, machine learning and scientific data.*
+
 - **Machine learning for noisy high-resolution signals**  
   Designed preprocessing, data augmentation and model evaluation workflows for PFAS identification from complex ¹⁹F NMR spectra, including simulated spectra and noise injection. Achieved **96% precision and 95% recall**, with a strong focus on error analysis and robustness.
 - **Python SaaS development for expert users**  
@@ -50,6 +56,7 @@ A local application for meeting recording, speech-to-text transcription and stru
   Built reproducible pipelines for data preparation, training, hyperparameter optimization, validation and model evaluation, with attention to traceability, documentation and FAIR data practices.
 - **Collaborative R&D and technical project work**  
   Contributed to multidisciplinary R&D projects, technical documentation, funding proposals and coordination between scientific, technical and user-facing stakeholders.
+
 My background is rooted in scientific R&D — including NMR, FTICR-MS, molecular data and biotechnology — but the core of my work has increasingly focused on **Python development, machine learning, data-intensive software and user-oriented tools**. I am particularly interested in applying these skills to broader technical and industrial problems.
 
 ---
