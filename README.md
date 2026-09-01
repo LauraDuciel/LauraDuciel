@@ -1,40 +1,67 @@
-# Hi, I'm Laura ! 👋👩‍🔬
+# Hi, I'm Laura ! 👋
 
-### 🧬 PhD in Biotechnology | Computational Scientist | R&D Engineer
+### PhD in Machine Learning applied to Biotechnology | Computational Scientist | R&D/Software Engineer
 
-I am a PhD-level **Computational Scientist & R&D Engineer** with 7 years of experience. I thrive at the exact intersection of Computer Science and Life Sciences, being as passionate about software engineering and machine learning as I am about biophysics and biotechnology. 
-
-My expertise goes far beyond standard data science. I am a hybrid professional who can:
-1. **Understand complex experimental physics/biology** (NMR, FTICR-MS).
-2. **Develop and deploy scientific software** to solve heavy computational bottlenecks.
-3. **Drive R&D strategy**, from drafting scientific content and securing grants (H2020, ANR) to managing the technical lifecycle of a project.
+PhD engineer with 7+ years of experience in Python, machine learning, data science and scientific software development.
+My background is in scientific R&D, where I worked on complex experimental data, machine learning pipelines and user-facing software. 
+Over time, my work has expanded toward backend development, APIs, deployment, automation and more recently generative AI.
+I enjoy building tools that are useful, maintainable and understandable by the people who use them.
 
 ---
 
-### 🛠️ Tech Stack & Skills
-* **Data Science & ML:** Python (Advanced), PyTorch, Keras, Scikit-Learn, Pandas, NumPy, HDF5
-* **Software Engineering & DevOps:** Flask, Docker, Linux, Git/Fossil, HTML5/CSS3/JS, SQL
-* **Scientific Domain:** NMR (¹H, ¹⁹F, 2D), FTICR-MS, Analytical Chemistry, FAIR Principles, Data Management Plans
-* **Automation & Grants:** Workflow Automation (n8n, Gumloop), Grant Writing (H2020, ANR, ADEME), Agile Project Management
+## What I work with
+### Software & Backend
+Python • FastAPI • Flask • REST APIs • SQL • Docker • Linux • Git / CI • pytest
+### AI & Data
+scikit-learn • PyTorch • TensorFlow / Keras • Pandas • NumPy  
+Machine learning • Deep learning • RAG • Embeddings • LLMs • Ollama • Whisper • Model evaluation
+### Data & R&D Engineering
+Scientific and high-dimensional data • HDF5 • Data visualization  
+Workflow automation • n8n • Monitoring • Technical documentation • Requirements analysis
 
 ---
 
-### 🚀 Highlighted Expertise & Achievements
-*🔒 **Note:** Most of my recent industrial R&D projects are confidential and securely hosted on private enterprise servers. Below are key technical highlights from my career:*
-
-* **PFAS Identification (Random Forest):** Engineered an ML pipeline and data augmentation strategy (simulated spectra, noise injection) to identify PFAS in environmental ¹⁹F NMR spectra. Achieved **96% accuracy and 95% recall**.
-* **Scientific SaaS Platform:** Translated research algorithms into a Dockerized SaaS application (Python/Flask backend, web frontend).
-* **2D FT-ICR MS Deconvolution:** Tackled RAM limitations when processing massive spectrometry datasets. Used an out-of-core solution using the **HDF5 format**, performing block-by-block data loading and dynamic resolution selection.
-* **Interactive Data Visualization:** Developed interactive scientific dashboards using **Bokeh** (including interactive volcano plots and spectral analysis tools) to make outputs easily interpretable for non-expert biologists.
-* **Deep Learning for NMR Signal Attribution:** Designed and trained neural networks for automated amino acid signal attribution. Outperformed the benchmark tool (Rescue2) with an 89.5% accuracy.
+## Recent projects
+### Molecular Screening ML API
+**Python • FastAPI • scikit-learn • pytest • Docker**
+A reproducible ML API for molecular classification from SMILES, including training, validation, testing and documentation.
+### PFAS Literature RAG
+**Python • FastAPI • Ollama • Embeddings • Hybrid Search**
+A local RAG system for scientific literature with source-grounded answers, citations, hybrid retrieval and comparison of retrieval strategies.
+### Meeting Notes Assistant
+**Python • Whisper • LLMs**
+A local application for meeting recording, speech-to-text transcription and structured note generation.
 
 ---
 
-### 📫 Let's Connect!
-I am actively looking for a **Data Scientist** or **R&D Engineer** role in Pharma, Biotech, or Environmental sectors (SMEs / human-sized companies preferred). I am ready to bring my polyvalence and efficiency to your team.
+## Selected Experience & Technical Highlights
+*🔒 Note: Most of my recent industrial R&D work is confidential. The examples below illustrate some of the technical problems I have worked on across software, machine learning and scientific data.*
+- **Machine learning for noisy high-resolution signals**  
+  Designed preprocessing, data augmentation and model evaluation workflows for PFAS identification from complex ¹⁹F NMR spectra, including simulated spectra and noise injection. Achieved **96% precision and 95% recall**, with a strong focus on error analysis and robustness.
+- **Python SaaS development for expert users**  
+  Developed and maintained Python/Flask applications within a SaaS platform, translating expert user needs into specifications and maintainable software features. Contributed to Docker/Linux deployment, Git/CI workflows, monitoring, documentation and technical support.
+- **Large-scale data processing and memory-efficient workflows**  
+  Worked on 2D FT-ICR MS deconvolution for very large datasets, addressing RAM limitations through out-of-core processing with **HDF5**, block-wise data loading and dynamic resolution selection.
+- **Interactive tools and data visualization**  
+  Built interactive scientific dashboards and analysis tools with **Bokeh**, including volcano plots and spectral exploration tools, with an emphasis on making complex outputs understandable to non-programming users.
+- **Deep learning for automated signal attribution**  
+  Designed and trained neural networks for automated NMR signal attribution, reaching **89.5% accuracy on experimental data** and outperforming the previous benchmark tool.
+- **Reproducible ML and data workflows**  
+  Built reproducible pipelines for data preparation, training, hyperparameter optimization, validation and model evaluation, with attention to traceability, documentation and FAIR data practices.
+- **Collaborative R&D and technical project work**  
+  Contributed to multidisciplinary R&D projects, technical documentation, funding proposals and coordination between scientific, technical and user-facing stakeholders.
+My background is rooted in scientific R&D — including NMR, FTICR-MS, molecular data and biotechnology — but the core of my work has increasingly focused on **Python development, machine learning, data-intensive software and user-oriented tools**. I am particularly interested in applying these skills to broader technical and industrial problems.
 
+---
+
+## Currently interested in
+Python development • Backend / APIs • Machine Learning • Applied AI • RAG / LLM applications • Data-intensive software • Scientific software
+
+---
+
+## Let's connect
 * **LinkedIn:** www.linkedin.com/in/laura-duciel
 * **Email:** laura.duciel@hotmail.fr
 * **Location:** Illkirch-Graffenstaden, France
 
-*"From the bench to the keyboard, transforming complex biological data into actionable ML models."*
+*"Transforming complex data into actionable ML models."*
